@@ -11,6 +11,7 @@ const TARGETS = [
   '.about__text > *',
   '.about__fact',
   '.qualities__card',
+  '.testimonials__card',
   '.services__item',
   '.tools__group',
   '.process__step',
