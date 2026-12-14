@@ -1113,7 +1113,7 @@ a {
 .works__list {
   display: flex;
   flex-direction: column;
-  gap: 3rem;
+  gap: 3.5rem;
   margin-top: 2rem;
 }
 
