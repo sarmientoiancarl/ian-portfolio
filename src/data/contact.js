@@ -4,11 +4,7 @@ export const contact = {
   phoneLink: '+639687842557',
   country: 'Philippines',
 
-  // Paste your Calendly link here, e.g. 'https://calendly.com/your-name/intro-call'
-  // Leave empty ('') to hide the booking button.
-  calendlyUrl: 'https://calendly.com/your-name/intro-call',
+  calendlyUrl: 'https://calendly.com/sarmiento-iancarl20/30min',
 
-  // Paste your Formspree form ID here, e.g. 'xyzabcde'
-  // Leave empty ('') to use the email fallback.
   formspreeId: 'mrpkkpbv',
 }
