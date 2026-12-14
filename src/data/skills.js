@@ -38,6 +38,10 @@ export const toolGroups = [
     group: 'Scheduling',
     tools: ['Calendly'],
   },
+  {
+    group: 'Design & Content',
+    tools: ['Canva', 'Figma', 'CapCut'],
+  },
 ]
 
 export const process = [
