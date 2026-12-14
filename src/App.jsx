@@ -5,6 +5,7 @@ import Footer from './components/Footer'
 import Home from './pages/Home'
 import Skills from './pages/Skills'
 import Contact from './pages/Contact'
+import useScrollReveal from './hooks/useScrollReveal'
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -15,6 +16,8 @@ function ScrollToTop() {
 }
 
 export default function App() {
+  useScrollReveal()
+
   return (
     <>
       <ScrollToTop />

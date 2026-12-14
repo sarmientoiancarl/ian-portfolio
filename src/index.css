@@ -582,3 +582,116 @@ a {
 .cta h2 {
   margin-bottom: 1.5rem;
 }
+
+/* ===== Animations ===== */
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: none; }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes glow-drift {
+  from { transform: translate(0, 0) scale(1); }
+  to   { transform: translate(-40px, 30px) scale(1.12); }
+}
+
+/* Scroll reveal */
+.reveal {
+  opacity: 0;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  animation: fade-up 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+  animation-delay: var(--reveal-delay, 0ms);
+}
+
+/* Navbar */
+.navbar {
+  animation: fade-in 0.6s ease backwards;
+}
+
+.navbar__logo {
+  transition: background 0.2s, color 0.2s;
+}
+
+/* Hero glow */
+.hero {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -10%;
+  right: -8%;
+  width: clamp(260px, 40vw, 520px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(140, 140, 140, 0.28) 0%,
+    rgba(140, 140, 140, 0) 65%
+  );
+  z-index: -1;
+  animation: glow-drift 14s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+/* Buttons */
+.btn {
+  transition: background 0.2s, color 0.2s, transform 0.2s;
+}
+
+/* Cards */
+.qualities__card,
+.tools__group {
+  transition: transform 0.25s ease, border-color 0.2s, box-shadow 0.25s ease;
+}
+
+.services__item h3 {
+  transition: transform 0.25s ease;
+}
+
+/* Hover effects (only on devices that support hover) */
+@media (hover: hover) {
+  .navbar__logo:hover {
+    background: var(--text);
+    color: var(--bg);
+  }
+
+  .btn:hover {
+    transform: translateY(-2px);
+  }
+
+  .qualities__card:hover,
+  .tools__group:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+    box-shadow: 0 10px 24px rgba(20, 20, 20, 0.08);
+  }
+
+  .services__item:hover h3 {
+    transform: translateX(6px);
+  }
+}
+
+/* Respect "reduce motion" settings */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .reveal {
+    opacity: 1;
+  }
+}
