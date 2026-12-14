@@ -1,7 +1,9 @@
+import CountUp from './CountUp'
+
 const stats = [
-  { value: '85', label: 'Avg. WPM' },
+  { value: <CountUp to={85} />, label: 'Avg. WPM' },
   { value: 'C1', label: 'CEFR English' },
-  { value: '2025', label: 'In VA since' },
+  { value: <CountUp from={2000} to={2025} />, label: 'In VA since' },
 ]
 
 export default function Stats() {

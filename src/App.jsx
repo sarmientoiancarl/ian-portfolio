@@ -7,6 +7,9 @@ import Home from './pages/Home'
 import Skills from './pages/Skills'
 import Contact from './pages/Contact'
 import useScrollReveal from './hooks/useScrollReveal'
+import usePageTitle from './hooks/usePageTitle'
+import Works from './pages/Works'
+
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -18,6 +21,7 @@ function ScrollToTop() {
 
 export default function App() {
   useScrollReveal()
+  usePageTitle()
 
   return (
     <>
@@ -28,6 +32,7 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/skills" element={<Skills />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/works" element={<Works />} />
         </Routes>
       </main>
       <Footer />

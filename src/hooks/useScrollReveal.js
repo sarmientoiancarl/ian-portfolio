@@ -18,6 +18,8 @@ const TARGETS = [
   '.summary__col',
   '.contact__item',
   '.contact__form',
+  '.works-table-wrap',
+  '.works__item',
 ].join(',')
 
 export default function useScrollReveal() {

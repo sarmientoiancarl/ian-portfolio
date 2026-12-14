@@ -25,6 +25,13 @@ export default function About() {
             nothing gets lost. My background in web and mobile app development
             also helps me pick up new tools quickly.
           </p>
+          <a
+            href={`${import.meta.env.BASE_URL}Sarmiento_Ian_Carl-CV.pdf`}
+            className="btn btn--ghost about__cv"
+            download
+          >
+            Download CV
+          </a>
         </div>
 
         <dl className="about__facts">
