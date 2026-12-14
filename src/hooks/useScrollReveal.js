@@ -16,6 +16,8 @@ const TARGETS = [
   '.tools__group',
   '.process__step',
   '.summary__col',
+  '.contact__item',
+  '.contact__form',
 ].join(',')
 
 export default function useScrollReveal() {
