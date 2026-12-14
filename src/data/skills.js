@@ -42,6 +42,10 @@ export const toolGroups = [
     group: 'Design & Content',
     tools: ['Canva', 'Figma', 'CapCut'],
   },
+  {
+    group: 'Forms',
+    tools: ['Formspree'],
+  },
 ]
 
 export const process = [
