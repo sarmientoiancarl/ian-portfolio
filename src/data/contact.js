@@ -4,7 +4,7 @@ export const contact = {
   phoneLink: '+639687842557',
   country: 'Philippines',
 
-  calendlyUrl: 'https://calendly.com/sarmiento-iancarl20/30min',
+  calendlyUrl: 'https://calendly.com/sarmiento-iancarl/intro-call',
 
   formspreeId: 'mrpkkpbv',
 }
