@@ -6,7 +6,7 @@ export const contact = {
 
   // Paste your Calendly link here, e.g. 'https://calendly.com/your-name/intro-call'
   // Leave empty ('') to hide the booking button.
-  calendlyUrl: '',
+  calendlyUrl: 'https://calendly.com/your-name/intro-call',
 
   // Paste your Formspree form ID here, e.g. 'xyzabcde'
   // Leave empty ('') to use the email fallback.

@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { contact } from '../data/contact'
+import CalendlyButton from '../components/CalendlyButton'
 
 export default function Contact() {
   const [status, setStatus] = useState('idle') // idle | sending | success | error
@@ -72,14 +73,12 @@ export default function Contact() {
             </dl>
 
             {contact.calendlyUrl && (
-              <a
-                href={contact.calendlyUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+              <CalendlyButton
+                url={contact.calendlyUrl}
                 className="btn btn--ghost contact__book"
               >
                 Book an intro call
-              </a>
+              </CalendlyButton>
             )}
           </div>
 
