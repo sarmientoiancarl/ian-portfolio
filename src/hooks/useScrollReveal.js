@@ -15,6 +15,7 @@ const TARGETS = [
   '.services__item',
   '.tools__group',
   '.process__step',
+  '.summary__col',
 ].join(',')
 
 export default function useScrollReveal() {

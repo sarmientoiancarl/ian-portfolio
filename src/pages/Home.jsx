@@ -3,6 +3,7 @@ import Stats from '../components/Stats'
 import About from '../components/About'
 import Qualities from '../components/Qualities'
 import Testimonials from '../components/Testimonials'
+import SkillsSummary from '../components/SkillsSummary'
 
 export default function Home() {
   return (
@@ -12,7 +13,7 @@ export default function Home() {
       <About />
       <Qualities />
       <Testimonials />
-      {/* Skills Summary comes next */}
+      <SkillsSummary />
     </>
   )
 }
