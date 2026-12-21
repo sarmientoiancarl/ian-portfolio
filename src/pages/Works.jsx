@@ -1,7 +1,11 @@
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { workRows, featuredWorks } from '../data/works'
+import Lightbox from '../components/Lightbox'
 
 export default function Works() {
+  const [active, setActive] = useState(null)
+
   return (
     <>
       <section className="container page-intro">
@@ -51,6 +55,16 @@ export default function Works() {
                 src={w.image}
                 alt={w.alt}
                 loading="lazy"
+                role="button"
+                tabIndex={0}
+                title="Click to enlarge"
+                onClick={() => setActive({ src: w.image, alt: w.alt })}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault()
+                    setActive({ src: w.image, alt: w.alt })
+                  }
+                }}
               />
               <div className="works__body">
                 <span className="works__tool">{w.tool}</span>
@@ -68,6 +82,8 @@ export default function Works() {
           Let’s work together
         </Link>
       </section>
+
+      {active && <Lightbox image={active} onClose={() => setActive(null)} />}
     </>
   )
 }

@@ -43,8 +43,8 @@ export const toolGroups = [
     tools: ['Canva', 'Figma', 'CapCut'],
   },
   {
-    group: 'Forms',
-    tools: ['Formspree'],
+    group: 'Website & Forms',
+    tools: ['WordPress', 'Formspree'],
   },
 ]
 

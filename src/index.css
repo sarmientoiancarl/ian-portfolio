@@ -1189,3 +1189,71 @@ a {
     order: 1;
   }
 }
+
+/* Lightbox */
+.works__img {
+  cursor: zoom-in;
+}
+
+.works__img:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 3px;
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(20, 20, 20, 0.9);
+  cursor: zoom-out;
+  animation: fade-in 0.25s ease;
+}
+
+.lightbox__frame {
+  position: relative;
+  line-height: 0;
+  cursor: default;
+}
+
+.lightbox__img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: calc(100vw - 2rem);
+  max-height: calc(100vh - 2rem);
+  max-height: calc(100dvh - 2rem);
+  object-fit: contain;
+  background: var(--bg-soft);
+}
+
+.lightbox__close {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+  color: var(--text);
+  border: 2px solid var(--text);
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.lightbox__close:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@media (hover: hover) {
+  .lightbox__close:hover {
+    background: var(--text);
+    color: var(--bg);
+  }
+}
