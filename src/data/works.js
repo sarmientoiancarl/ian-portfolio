@@ -100,4 +100,18 @@ export const featuredWorks = [
     image: `${base}works/zoho-campaigns-email-marketing.png`,
     alt: 'Zoho Campaigns list of scheduled email marketing campaigns',
   },
+{
+    title: 'Calendar Management',
+    tool: 'Google Calendar',
+    text: 'A color-coded monthly calendar that tracks bookings, pickups, and returns at a glance, so schedules stay clear and nothing overlaps.',
+    image: `${base}works/google-calendar-scheduling.png`,
+    alt: 'Google Calendar month view with color-coded bookings',
+  },
+  {
+    title: 'Records Tracking',
+    tool: 'Google Sheets',
+    text: 'A client records sheet with status dropdowns, dates, payments, and totals in one place, so every booking is easy to follow and update.',
+    image: `${base}works/google-sheets-data-organization-2.png`,
+    alt: 'Google Sheets client records tracker with status, dates, and payments',
+  },
 ]
