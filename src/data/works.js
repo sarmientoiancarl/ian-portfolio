@@ -114,4 +114,11 @@ export const featuredWorks = [
     image: `${base}works/google-sheets-data-organization-2.png`,
     alt: 'Google Sheets client records tracker with status, dates, and payments',
   },
+  {
+    title: 'Booking Setup',
+    tool: 'Calendly',
+    text: 'A one-on-one intro call set up with Google Meet, buffer times, a short invitee form, and email reminders, so clients can book a slot without back-and-forth messages.',
+    image: `${base}works/calendly-booking-setup.png`,
+    alt: 'Calendly event type settings for a 30-minute intro call',
+  },
 ]
