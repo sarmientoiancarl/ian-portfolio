@@ -38,6 +38,11 @@ export const workRows = [
     tools: 'Zoho Campaigns',
   },
   {
+    task: 'Blog Creation',
+    details: 'Writing, categorizing, and scheduling blog posts with SEO and readability checks.',
+    tools: 'WordPress',
+  },
+  {
     task: 'Documentation',
     details: 'Writing down processes and updates so work stays consistent and easy to hand over.',
     tools: 'Notion, Google Docs',
@@ -66,5 +71,33 @@ export const featuredWorks = [
     text: 'An inbox sorted with labels and filters, so priority emails stand out and routine messages are handled without clutter.',
     image: `${base}works/gmail-email-organization.png`,
     alt: 'Gmail inbox organized with labels and filters',
+  },
+  {
+    title: 'Blog Creation',
+    tool: 'WordPress',
+    text: 'Blog posts written, categorized, and scheduled in advance, with SEO and readability checks so every post is ready before it goes live.',
+    image: `${base}works/wordpress-blog-creation.png`,
+    alt: 'WordPress posts list with scheduled blog posts, categories, and SEO scores',
+  },
+  {
+    title: 'Email Management',
+    tool: 'Gmail',
+    text: 'A busy inbox kept under control with color-coded labels for every client, starred priorities, and quick follow-ups, so nothing gets missed.',
+    image: `${base}works/gmail-email-management.png`,
+    alt: 'Gmail inbox with color-coded client labels and starred emails',
+  },
+  {
+    title: 'Data Organization',
+    tool: 'Google Sheets',
+    text: 'A billing tracker with monthly tabs, clear totals, and a summary at the top, so numbers are easy to review and always up to date.',
+    image: `${base}works/google-sheets-data-organization.png`,
+    alt: 'Google Sheets monthly billing tracker with summary and totals',
+  },
+  {
+    title: 'Email Marketing Campaign',
+    tool: 'Zoho Campaigns',
+    text: 'Recurring email campaigns for clients and leads, scheduled on a fixed calendar so every audience gets consistent, on-time communication.',
+    image: `${base}works/zoho-campaigns-email-marketing.png`,
+    alt: 'Zoho Campaigns list of scheduled email marketing campaigns',
   },
 ]
